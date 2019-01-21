@@ -153,8 +153,9 @@ Takes two *two-dimensional* sfml vector objects (e.g. sf::Vector2f) and returns 
 sf::Vector2f vec1( 1, 0 );
 sf::Vector2f vec2( 0, 1 );
 auto angle = sf::getAngleBetween( vec1, vec2 ); // result: 90 degrees
+```
 
-### Returns a vector rotated with a given angle in degrees
+### getRotated
 #### `template <typename T> inline void getRotated( const T& vec, double angle )`
 
 Takes a *two-dimensional* sfml vector object (e.g. sf::Vector2f) and a `double` scalar as an angle in *degrees* and returns an object of the same vector type. The result is the rotated version of the input vector with the given angle, while keeping the original input vector as it is (because it is `const`). It rotates the vector counter clockwise.
@@ -162,8 +163,9 @@ Takes a *two-dimensional* sfml vector object (e.g. sf::Vector2f) and a `double` 
 ```c++
 sf::Vector2f vec( 2, 1 ); // won't be altered
 auto normalizedVec = sf::getNormalized( vec );
+```
 
-### Rotates a vector in-place with a given angle in degrees
+### rotate
 #### `template <typename T> inline T& rotate( T& vec, double angle )`
 
 Takes a *two-dimensional* sfml vector object (e.g. sf::Vector2f) and a `double` scalar as angle in *degrees*. It rotates the input vector in-place with the given angle and returns a reference to the altered input vector. It rotates the vector counter clockwise.

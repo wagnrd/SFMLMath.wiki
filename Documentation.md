@@ -1,8 +1,8 @@
 ### General Notes
 
-Even though the requirements are set to C++17 you can use it with C++11 as well. But it is highly recommended to use it with a C++17 compiler to exploit the *mandatory copy elision* to eliminate the need of copying while returning a newly generated object, which makes your code a lot more efficient.
+This library is currently for two-dimensional vectors only. Feel free to add specializations for three-dimensional vectors as well, or file an issue or a pull request.
 
-If you don't have *Boost* and don't want to install it, you can just change the declaration of `PI` with your own implementation to get rid of this dependency.
+You can use this library with C++98 but it is highly recommended to use it with a C++17 compiler to exploit the *mandatory copy elision* to eliminate the need of copying while returning a newly generated object, which makes your code a lot more efficient.
 
 ### Vector addition
 #### `template <typename T> T operator+( const T& vec1, const T& vec2 )`

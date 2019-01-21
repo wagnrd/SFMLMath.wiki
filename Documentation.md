@@ -48,4 +48,4 @@ Takes and arbitrary vector type and performs a vector addition and returns a new
 #### `template <typename T> inline void getRotated( const T& vec, double angle )`
 
 ### Rotates a vector in-place with a given angle in degrees
-#### `template <typename T> inline T& rotate( T& vec, double angle )
+#### `template <typename T> inline T& rotate( T& vec, double angle )`

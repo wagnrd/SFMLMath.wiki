@@ -1,15 +1,36 @@
 ### Vector addition
 #### `template <typename T> T operator+( const T& vec1, const T& vec2 )`
-Takes and arbitrary vector type and performs a vector addition and returns a new vector object with the result.
+
+Takes two arbitrary *two dimensional* sfml vector types (e.g. sf::Vector2f) and performs a vector addition and returns a new vector object with as the result.
+
+```c++
+sf::Vector2f vec1(1, 2);
+sf::Vecotr2f vec2(2, 3);
+auto result = vec1 + vec2; // result = (3, 5)
+```
 
 ### Vector subtraction
 #### `template <typename T> T operator-( const T& vec1, const T& vec2 )`
 
-### Scalar multiplication
-#### `template <typename T, typename U> T operator*( const T& vec, U scalar )`
+Takes two arbitrary *two dimensional* sfml vector types (e.g. sf::Vector2f) and performs a vector subtraction and returns a new vector object with as the result.
+
+```c++
+sf::Vector2f vec1(3, 4);
+sf::Vecotr2f vec2(2, 2);
+auto result = vec1 - vec2; // result = (1, 2)
+```
 
 ### Scalar multiplication
+#### `template <typename T, typename U> T operator*( const T& vec, U scalar )`
 #### `template <typename U, typename T> T operator*( U scalar, const T& vec )`
+
+Takes two arbitrary *two dimensional* sfml vector types (e.g. sf::Vector2f) and performs a scalar multiplication and returns a new vector object with as the result.
+
+```c++
+sf::Vector2f vec(3, 2);
+auto result1 = vec * 3; // result = (9, 6)
+auto result2 = 3 * vec;
+```
 
 ### Returns the dot product of two given vectors
 #### `template <typename T> double operator*( const T& vec1, const T& vec2 )`

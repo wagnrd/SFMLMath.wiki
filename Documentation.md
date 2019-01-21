@@ -178,5 +178,5 @@ The implementation of this function converts degrees to radians. Feel free to ad
 
 Because it returns the reference to the input vector those types of functions can be chained:
 ```c++
-sf::rotate( sf::normalize( sf::invert( vec ) );
+sf::rotate( sf::normalize( sf::invert( vec ) ) );
 ```

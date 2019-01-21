@@ -3,7 +3,7 @@ Welcome to the SFMLMath wiki!
 You are welcome to contribute to this project so it will become a more complete library or fix some bugs or just improve the code structure.
 
 ## Getting Started
-Since this is a header-only library you can just save it in your `modules` folder or where ever you store your global c++ libraries.
+Since this is a header-only library you can just save it in your `include` folder or where ever you store your global C++ libraries. Typically you can find it in `\usr\include` in Linux systems.
 
 If you want to keep it more project local, then you can just add the file to your project folder. But keep in mind, that you have to specify it in your CMakeLists.txt by adding it to your executable like this:
 ```cmake

@@ -1,6 +1,6 @@
 Welcome to the SFMLMath wiki!
 
-You are welcome to contribute to this project so it will become a more complete library or fix some bugs or just improve the code structure.
+You are welcome to contribute to this project so it will become a more complete library. This is done through filing issues, sending pull requests or just spreading the word.
 
 ## Getting Started
 Since this is a header-only library you can just save it in your `include` folder or where ever you store your global C++ libraries. Typically you can find it in `\usr\include` in Linux systems.
